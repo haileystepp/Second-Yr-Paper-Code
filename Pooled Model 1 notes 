@@ -1,0 +1,29 @@
+Pooled model notes
+DV Notes
+The DV has to be able to accomodate the differences in the categories, I am harmonizing the categories for this model--NOT redefining anyone lol
+So, I constructed a pooled comparison model where the outcome distinguishes between White identification, identification with the relevant racialized minority category (Black for BW biracials and Latino for Latino respondents), and multiracial identification.
+--------------------
+Findings:
+Strong Skin-tone effect for non-white identity; Skin tone strongly predicts identifying with the non-white group instead of white.
+skin_bin.L  p = 0.000
+
+Group Differences: 
+constrained_groupBW Biracial p ≈ .0002
+The baseline identity distribution differs between Latinos and BW biracials, which we expect.
+
+Interaction: 
+skin_bin × group → not strongly significant
+This means that The direction of the skin tone effect is similar across groups.
+So, Skin tone operates as a common racializing mechanism across different mixed populations.
+
+Latinos: 
+Key pattern is that as skin tone darkens White identity was increasing.
+Lighter-skinned Latinos overwhelmingly identify as Latino. Darker-skinned Latinos are more likely to move toward White or multiracial identification categories depending on context.
+
+BW Biracials: 
+As skin tone darkens Lighter-skinned White identity increases & Black identity decreases
+Either way, strong reallocation across identity categories as skin tone changes.
+
+Marginal Effects Figure 
+
+

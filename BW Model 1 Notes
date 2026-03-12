@@ -1,0 +1,51 @@
+BW Simple Model Findings
+| Identity    | Light | Medium | Dark |
+| ----------- | ----- | ------ | ---- |
+| Black       | 117   | 23     | 4    |
+| Multiracial | 8     | 14     | 6    |
+| White       | 13    | 12     | 12   |
+
+Light skin → overwhelmingly Black identification
+Dark skin → more White and Multiracial
+Moving toward darker skin reduces the log-odds of identifying as Black relative to White.
+
+BW Full Model Findings 
+H1b says: darker skin → higher likelihood of identifying as Black rather than White
+
+Key coef:
+Black ~ skin_bin.L = -2.57
+p ≈ 4.98e-07
+So in this sample, darker skin → more likely to identify as White rather than Black
+= Opposite of my hypothesis 
+Why? 
+I think it is due to small dark-skin sample: 
+| Identity    | N  |
+| ----------- | -- |
+| Black       | 4  |
+| Multiracial | 6  |
+| White       | 12 |
+So the small counts may be making some weird findings
+AND:the multiracial category increases in darker bins; so some darker respondents may choose multiracial rather than Black.
+
+Overall, 
+Even though the direction differs from the hypothesis: the relationship between skin tone and identity is clearly significant
+Key arg still holds: skin tone strongly structures racial identification among Black–White biracials.
+
+Predicted Probabilities Findings 
+| Skin Tone | White    | Black    | Multiracial |
+| --------- | -------- | -------- | ----------- |
+| Light     | 0.09     | **0.85** | 0.06        |
+| Medium    | 0.24     | **0.47** | 0.29        |
+| Dark      | **0.55** | 0.18     | 0.27        |
+
+As skin tone becomes darker:
+Black ID Declines: 0.85 → 0.47 → 0.18
+White ID Increases: 0.09 → 0.24 → 0.55
+Mixed ID Increases: 0.06 → 0.29 → 0.27
+
+Results show the opposite pattern of what was expected: darker skin → lower probability of identifying as Black and higher probability of identifying as White or Multiracial.
+
+Summary: 
+Among Black–White biracial respondents, skin tone is strongly associated with racial self-identification. Light-skinned respondents have an 85% predicted probability of identifying as Black and only a 9% probability of identifying as White. As skin tone darkens, however, the probability of Black identification declines sharply. Dark-skinned respondents have only an 18% predicted probability of identifying as Black, while the probability of identifying as White rises to 55%. Multiracial identification also increases modestly across skin tone categories. These results indicate that racial identification among Black–White biracials does not follow a simple hypodescent pattern; instead, identity choices vary substantially across phenotypical presentation.
+
+

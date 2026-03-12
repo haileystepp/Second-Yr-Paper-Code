@@ -1,0 +1,80 @@
+Latino predicted probabilities: 
+| Skin Tone | White | Latino    | Multiracial |
+| --------- | ----- | --------- | ----------- |
+| Light     | 0.034 | **0.936** | 0.031       |
+| Medium    | 0.090 | **0.840** | 0.071       |
+| Dark      | 0.247 | **0.595** | 0.158       |
+
+As skin tone gets darker:
+Probability of identifying as White increases
+0.03 → 0.09 → 0.25
+Probability of identifying as Latino decreases
+0.94 → 0.84 → 0.60
+Multiracial identity also increases
+0.03 → 0.07 → 0.16
+
+My hypothesis predicted: arker skin → less White identity → more Latino identity
+My findings: darker skin → less White identity → more Latino identity
+
+Why? 
+Maybe measurement issue darker skin → less Latino identity and more White/multiracial selection
+So, many race_prime forces respondents to choose one category. or view race as White or Black
+
+So, I ran a 4 category as a robustness check
+Predicted Probabilties: 
+| Skin Tone  | White | Black | Latino    | Multiracial |
+| ---------- | ----- | ----- | --------- | ----------- |
+| **Light**  | 0.033 | 0.034 | **0.932** | 0.001       |
+| **Medium** | 0.089 | 0.067 | **0.838** | 0.005       |
+| **Dark**   | 0.246 | 0.144 | **0.596** | 0.013       |
+
+As skin tone becomes darker:
+
+White identification increases
+0.03 → 0.09 → 0.25
+
+Black identification increases
+0.03 → 0.07 → 0.14
+
+Latino identification decreases
+0.93 → 0.84 → 0.60
+
+Multiracial remains small.
+
+Key Coef: 
+Latino  skin_bin.L = -1.73   p < .001
+Darker skin significantly decreases the probability of Latino identification relative to White.
+
+So findings show that Darker skin significantly decreases the probability of Latino identification relative to White.
+Instead, darker respondents become more likely to identify as: Black or White
+That suggests identity fragments across racial categories, which is exactly what your theory predicts.
+
+White increase explained: 
+For many Latinos: Latino = ethnicity; Race = White or Black
+Because your DV forces a single racial category, some respondents shift away from Latino
+= Measurement issue. 
+
+Black increase in probability = important 
+0.03 → 0.07 → 0.14
+this suggests darker Latinos may be racialized as Black or identify with Black categories.
+So, the robustness model shows darker phenotype pushes some respondents toward Black identification.
+
+Overall,
+The robustness model shows that the movement away from Latino is partly toward: Black identification.
+The result changes are not random but racially structured 
+Skin tone is strongly associated with racial self-identification among Latino respondents. Darker skin significantly reduces the probability of identifying as Latino while increasing the probability of identifying as White or Black.
+This supports the broader argument that racial identity is not fixed but shaped by phenotypical cues that structure racial classification.
+
+Figure 1 Caption
+Figure 1. Predicted probability of racial identification across skin tone among Latino respondents. Predicted probabilities are estimated from a multinomial logit model with skin tone as the sole predictor. As skin tone darkens, the probability of identifying as Latino declines, while the probability of identifying as White or multiracial increases.
+
+Figure 1A: 
+Figure 1A. Predicted probability of racial identification across skin tone among Latino respondents. Predicted probabilities are estimated from a multinomial logit robustness model distinguishing White, Black, Latino, and Multiracial/Other identity categories. As skin tone darkens, the probability of identifying as Latino declines, while the probability of identifying as White or Black increases.
+
+Light skin: very high probability of identifying as Latino (0.932)
+
+Medium skin: still mostly Latino (0.838)
+
+Dark skin: lower probability of Latino (0.596) and higher probability of White (0.246) and Black (0.144)
+
+
